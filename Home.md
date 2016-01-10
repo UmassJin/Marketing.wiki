@@ -38,7 +38,7 @@ Welcome to the Marketing wiki!
 ## Customer Centric
 A truly customer centric company will identify you and will be able to value you and make recommendations no matter what's the interaction you with them (on-line or in-store)
 
-### Walmart -> not the "Customer Centric"
+*** Walmart -> not the "Customer Centric"
   * they understand the customer in very generic way but they make very little effort to understand the customers in a very specific granular way as a direct marketer would suggest 
 
 *** Apple -> not the "Customer Centric"
@@ -50,7 +50,15 @@ A truly customer centric company will identify you and will be able to value you
     * What's your favor, what's your best movie, being a trusted advisor to the really good customers, finding ways to lock that customer and so on.
   * But in the national level, not the "Customer Centric"
 
-***
+*** Nordstrom
+  * Not really focus on the value of customer
+  * today use the data to do a little more targeting
+
+## What is Customer Centricity ?
+Customer centricity is a strategy that aligns a company's development/delivery of its products/services around the current and future needs of a select set of customers in order to maximize their long-term financial value to the firm.
+
+Customer centricity requires the company to be willing and able to change its organizational design, performance metrics, and employee/distributor incentive structures to focus on this long-run value creation/delivery process.
+
  
 
 
