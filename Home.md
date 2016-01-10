@@ -55,10 +55,29 @@ A truly customer centric company will identify you and will be able to value you
   * today use the data to do a little more targeting
 
 ## What is Customer Centricity ?
-Customer centricity is a strategy that aligns a company's development/delivery of its products/services around the current and future needs of a select set of customers in order to maximize their long-term financial value to the firm.
+* Customer centricity is a strategy that aligns a company's development/delivery of its products/services around the current and future needs of a select set of customers in order to maximize their long-term financial value to the firm.
 
-Customer centricity requires the company to be willing and able to change its organizational design, performance metrics, and employee/distributor incentive structures to focus on this long-run value creation/delivery process.
+* Customer centricity requires the company to be willing and able to change its organizational design, performance metrics, and employee/distributor incentive structures to focus on this long-run value creation/delivery process.
 
- 
+* Customer centricity requires us to look ahead, figure out who the valuable customers will be and do things for them to help them recognize that we have their best interested in mind. 
+
+## Living in a Customer-Centric World
+### key points
+* The goal of the firm is to **maximize shareholder value.**
+* Celebrate **customer heterogeneity**: distinguish the profitable customers from the less profitable ones
+* Focus on future profitability **(customer lifetime value)** rather than past profits
+* Success arises through enhanced (and/or more efficient) customer **acquisition, retention and development**. 
+  * what kind of customer should we acquiring and how much should we acquire them ?
+  * in the retention side, should we keep everybody ?
+* Customer-centric organizational structure
+
+### Questions 
+* What's the overarching objective for a customer-centric commercial enterprise ?
+  * **Maximizing shareholder value**, not building loyalty, creating satisfaction 
+* What's the key to success in a customer centric world ?
+  * Celebrating customer heterogeneity, not lowering costs of customer acquisition, having a loyalty program.
+* What's the relationship between past profitability and CLV?
+  * The past is an imperfect guide to the future
+
 
 
