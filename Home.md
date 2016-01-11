@@ -70,6 +70,7 @@ A truly customer centric company will identify you and will be able to value you
   * what kind of customer should we acquiring and how much should we acquire them ?
   * in the retention side, should we keep everybody ?
 * Customer-centric organizational structure
+* The competitive advantage - "relationship expertise" with respect to focal customers
 
 ### Questions 
 * What's the overarching objective for a customer-centric commercial enterprise ?
@@ -78,6 +79,9 @@ A truly customer centric company will identify you and will be able to value you
   * Celebrating customer heterogeneity, not lowering costs of customer acquisition, having a loyalty program.
 * What's the relationship between past profitability and CLV?
   * The past is an imperfect guide to the future
+* How is "relationship expertise" potentially more sustainable than "product expertise" ?
+  * Customer relationship data can't be commoditized
 
+## More reflections on Customer Centricity 
 
 
